@@ -1,0 +1,97 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    background-color: rgb(255, 82, 0);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 140px;
+}
+
+.logo{
+    width: 120px;
+}
+
+.header-right{
+    display: flex;
+    gap: 44px;
+    align-items: center;
+}
+
+.header-right a{
+    color: white;
+    text-decoration: none;
+    font-family: gilroy;
+    font-weight: bold;
+
+}
+
+.btn-1{
+    border-radius: 15px ;
+    border: 1.5px solid white;
+    height: 50px;
+    width: 180px;
+    background-color: rgb(255, 82, 0);
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+     padding: o 44px;
+    cursor: pointer;
+}
+
+.arrow-icon {
+  rotate: -45deg;
+}
+
+
+.btn-2{
+    border-radius:15px ;
+    height: 52px;
+    width: 100px;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    padding: o 44px;
+    cursor: pointer;
+}
+
+.hero{
+    display: flex;
+    background-color: rgb(255, 82, 0);
+    justify-content: space-between;
+}
+
+.hero-center{
+      width: 720px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+  padding-top: 64px;
+
+}
+.hero-center h1 {
+  color: white;
+  font-size: 48px;
+}
+
+
+.hero-left img,
+.hero-right img{
+    width: 248px;
+}
+
+.offer-img{
+    display: flex;
+    justify-content: center;
+    width: 300px;
+    height: 300px;
+    padding-left: 40px;
+    cursor: pointer;
+}
